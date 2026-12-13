@@ -125,8 +125,8 @@ function drawLid(f) {
   const pv = f.lidP || f.p;
   c.font = '800 70px "League Spartan", sans-serif'; c.fillText(pv != null ? `${pv} G` : 'HIGH', 238, 470);
   c.font = '800 44px "League Spartan", sans-serif'; c.fillText('PROTEIN', 238, 526);
-  c.font = '700 34px "League Spartan", sans-serif'; c.fillText('MIXED BY', C, 456);
-  c.fillStyle = f.ink; fitFont(c, f.name.toUpperCase(), 800, 70, '"League Spartan", sans-serif', 300); c.fillText(f.name.toUpperCase(), C, 516);
+  if (f.mixed) { c.font = '700 34px "League Spartan", sans-serif'; c.fillText('MIXED BY', C, 456); }
+  c.fillStyle = f.ink; fitFont(c, f.name.toUpperCase(), 800, f.mixed ? 70 : 76, '"League Spartan", sans-serif', 300); c.fillText(f.name.toUpperCase(), C, f.mixed ? 516 : 494);
   c.fillStyle = '#2C1810'; c.font = '700 34px "League Spartan", sans-serif'; c.fillText('NO ADDED', 790, 456);
   c.fillStyle = f.ink; c.font = '800 60px "League Spartan", sans-serif'; c.fillText('SUGAR', 790, 512);
   // emblem in the wave

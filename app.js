@@ -19,7 +19,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const FL = AK.flavors.filter(f => !f.hidden), BY = Object.fromEntries(FL.map(f => [f.id, f]));
 const BUY = () => FL.filter(f => !f.soldOut);     // flavors you can order right now
-const SHORTS = { kinder: 'KINDER', lotus: 'LOTUS', pistachio: 'PISTA', snickers: 'SNICK', twix: 'TWIX', cheesecake: 'CHEESE', peanut: 'PB', kitkat: 'KITKAT', galaxy: 'GALAXY', oreo: 'OREO', dark: 'DARK' };
+const SHORTS = { pistachio: 'PISTA', bisco: 'BISCO', cheesecake: 'CHEESE', chococrisp: 'CRISP', darkvelvet: 'DARK', peanut: 'PB', milkdelight: 'MILK', caramelcrunch: 'CRUNCH', caramelnut: 'CNUT', cookies: 'COOKIE', almond: 'ALMOND',
+  'old-kinder': 'KINDER', 'old-lotus': 'LOTUS', 'old-pistachio': 'PISTA', 'old-snickers': 'SNICK', 'old-twix': 'TWIX', 'old-cheesecake': 'CHEESE', 'old-peanut': 'PB', 'old-kitkat': 'KITKAT', 'old-galaxy': 'GALAXY', 'old-oreo': 'OREO', 'old-dark': 'DARK' };
 const SHORT = id => SHORTS[id] || BY[id].name.toUpperCase().replace(/[^A-Z0-9 ]/g, '').split(' ')[0].slice(0, 6);
 const ICON = {
   plus: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 2.5v11M2.5 8h11"/></svg>',
