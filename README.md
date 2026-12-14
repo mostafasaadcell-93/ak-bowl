@@ -25,9 +25,9 @@ It's plain HTML/CSS/JS with no build step. The 3D cup uses Three.js, and Three.j
 
 ## Flavors (Dec 2026 lineup)
 
-11 flavors, with photos and nutrition taken from their new packaging: Pistachio, Bisco Gold, Cheesecake, Choco Crisp, Dark Velvet, Peanut Butter, Milk Delight, Caramel Crunch, Caramel Nut, Cookies & Cream, Roasted Almond.
+11 flavors, with photos and nutrition taken from their new packaging: Pistachio, Dulice Gold, Cheesecake, Choco Crisp, Dark Velvet, Peanut Butter, Milk Delight, Caramel Crunch, Caramel Nut, Cookies & Cream, Roasted Almond.
 
-The old flavors (Lotus, Pistachio, Snickers, Twix, Cheesecake, Peanut Butter, Kit Kat, Galaxy, Kinder, Oreo, Dark Chocolate) are **kept, hidden**: they sit at the bottom of `data.js` with ids starting `old-`, and their photos are in `assets/photos/old`. To bring one back, unhide it in the owner panel (Flavors) and publish.
+The old flavors (Lotus, Pistachio, Snickers, Twix, Cheesecake, Peanut Butter, Kit Kat, Galaxy, Kinder, Oreo, Dark Chocolate, and Bisco Gold) are **kept, hidden**: they sit at the bottom of `data.js` with ids starting `old-`, and their photos are in `assets/photos/old`. To bring one back, unhide it in the owner panel (Flavors) and publish.
 
 ## Confirm with AK Bowl
 

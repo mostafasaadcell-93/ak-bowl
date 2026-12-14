@@ -50,8 +50,8 @@ window.AK = /*AK-CONFIG-START*/{
    "hidden": false
   },
   {
-   "id": "bisco",
-   "name": "Bisco Gold",
+   "id": "dulice",
+   "name": "Dulice Gold",
    "p": 40,
    "c": 19,
    "k": 377,
@@ -60,8 +60,8 @@ window.AK = /*AK-CONFIG-START*/{
    "ink": "#7A4A22",
    "fill": "#B0723A",
    "top": "#C9944E",
-   "tag": "Caramel biscuit",
-   "photo": "bisco",
+   "tag": "Caramel biscuit crumble",
+   "photo": "dulice",
    "soldOut": false,
    "isNew": false,
    "hidden": false
@@ -419,6 +419,23 @@ window.AK = /*AK-CONFIG-START*/{
    "isNew": false,
    "hidden": true,
    "mixed": true
+  },
+  {
+   "id": "old-bisco",
+   "name": "Bisco Gold",
+   "p": 40,
+   "c": 19,
+   "k": 377,
+   "f": 15.7,
+   "lid": "#C9922E",
+   "ink": "#7A4A22",
+   "fill": "#B0723A",
+   "top": "#C9944E",
+   "tag": "Caramel biscuit",
+   "photo": "old/bisco",
+   "soldOut": false,
+   "isNew": false,
+   "hidden": true
   }
  ]
 }/*AK-CONFIG-END*/;
